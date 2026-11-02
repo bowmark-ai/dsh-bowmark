@@ -1,0 +1,65 @@
+{
+  "name": "dsh-bowmark",
+  "version": "0.1.0",
+  "description": "Connect Bowmark's remote MCP server to DeepSeek Harness. Typed functions for live websites; the API key stays in the BOWMARK_API_KEY credential.",
+  "license": "MIT",
+  "author": "Bowmark <support@bowmark.ai>",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "README*.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check src/index.js && node --check src/endpoint.js",
+    "check:pack": "node scripts/check-pack.mjs"
+  },
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bowmark-ai/dsh-bowmark.git"
+  },
+  "homepage": "https://github.com/bowmark-ai/dsh-bowmark#readme",
+  "bugs": {
+    "url": "https://github.com/bowmark-ai/dsh-bowmark/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "cordis",
+    "bowmark",
+    "mcp",
+    "web-data"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.0.4",
+    "@deepseek-ai/dsh-credentials": ">=0.2.1-0 <0.3.0",
+    "@deepseek-ai/dsh-mcp-client": ">=0.2.1-0 <0.3.0",
+    "@deepseek-ai/schemastery": "~3.18.4"
+  }
+}

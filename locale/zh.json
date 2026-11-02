@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Bowmark",
+    "description": "接入 Bowmark 的远程 MCP 服务器，让智能体查找并调用面向实时网站的类型化函数。API Key 保存在 BOWMARK_API_KEY 凭据中。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Bowmark",
+    "description": "Connects Bowmark's remote MCP server so the agent can look up and call typed functions for live websites. The API key stays in the BOWMARK_API_KEY credential."
+  }
+}
