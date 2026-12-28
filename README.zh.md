@@ -31,7 +31,7 @@ dsh plugin --profile web add github:bowmark-ai/dsh-bowmark
 
 如果当前会话中没有出现工具，请重启 DeepSeek Harness。
 
-在 [bowmark.ai](https://bowmark.ai/sign-up) 免费注册（附送免费 $10 用量），在 [bowmark.ai/dashboard/keys](https://bowmark.ai/dashboard/keys) 创建 Key，然后在插件设置中填写 `BOWMARK_API_KEY` 凭据，或在启动 DeepSeek Harness 的环境中导出同名变量。
+在 [bowmark.ai](https://bowmark.ai/sign-up) 免费注册（附送 300 次免费运行），在 [bowmark.ai/dashboard/keys](https://bowmark.ai/dashboard/keys) 创建 Key，然后在插件设置中填写 `BOWMARK_API_KEY` 凭据，或在启动 DeepSeek Harness 的环境中导出同名变量。
 
 ## Configuration
 

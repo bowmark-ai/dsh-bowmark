@@ -31,7 +31,7 @@ dsh plugin --profile web add github:bowmark-ai/dsh-bowmark
 
 Restart DeepSeek Harness if the tools do not appear in the current session.
 
-Make a free account at [bowmark.ai](https://bowmark.ai/sign-up) (it comes with a free $10 of usage), create a key at [bowmark.ai/dashboard/keys](https://bowmark.ai/dashboard/keys), then set the `BOWMARK_API_KEY` credential in this plugin's settings, or export the same name in the environment that launches DeepSeek Harness.
+Make a free account at [bowmark.ai](https://bowmark.ai/sign-up) (it comes with 300 free runs), create a key at [bowmark.ai/dashboard/keys](https://bowmark.ai/dashboard/keys), then set the `BOWMARK_API_KEY` credential in this plugin's settings, or export the same name in the environment that launches DeepSeek Harness.
 
 ## Configuration
 
